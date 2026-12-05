@@ -67,10 +67,10 @@
       "sousTitre": "",
       "accroche": "No more mobs !",
       "auteur": "NylenCode",
-      "build": 3,
-      "version": "1.3.1+3",
-      "date": "2026-12-05T11:18:04.407Z",
-      "notes": "Jade affiche les informations des monstres, animaux, boss et joueurs quand on les vise.",
+      "build": 4,
+      "version": "1.3.1+4",
+      "date": "2026-12-05T13:14:34.423Z",
+      "notes": "Retour aux réglages Jade précédents.",
       "changements": {
         "ajoutes": [],
         "retires": [],
@@ -78,8 +78,8 @@
           "config/jade/jade.json"
         ]
       },
-      "taille": 1143809631,
-      "manifeste": "packs/integrated-boogaloo/3.json",
+      "taille": 1143809633,
+      "manifeste": "packs/integrated-boogaloo/4.json",
       "image": null,
       "theme": {
         "police": "cinzel",
