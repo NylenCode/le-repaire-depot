@@ -179,5 +179,14 @@
   "witchery": "both",
   "xaerominimap": "both",
   "xaeroworldmap": "both",
-  "yet_another_config_lib_v3": "both"
+  "yet_another_config_lib_v3": "both",
+  "attributesetter": "both",
+  "carryon": "both",
+  "diegesis": "both",
+  "farmersdelight": "both",
+  "handson_delight": "both",
+  "ironfurnaces": "both",
+  "realisticchop": "both",
+  "toms_storage": "both",
+  "trashslot": "both"
 }
