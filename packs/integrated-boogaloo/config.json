@@ -9,7 +9,8 @@
   },
   "serveur": {
     "adresse": "26.140.196.169",
-    "port": 25565
+    "port": 25565,
+    "aide": ""
   },
   "inclure": [],
   "premierLancement": [
